@@ -1,0 +1,5 @@
+medical_note = """
+Patient reports dyspnea on exertion and intermittent chest pain.
+ECG indicates possible ischemic changes.
+Advised follow-up with cardiology and stress test.
+"""
