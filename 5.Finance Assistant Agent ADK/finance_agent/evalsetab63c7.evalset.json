@@ -1,0 +1,59 @@
+{
+  "eval_set_id": "evalsetab63c7",
+  "name": "evalsetab63c7",
+  "eval_cases": [
+    {
+      "eval_id": "casee90099",
+      "conversation": [
+        {
+          "invocation_id": "e-85cef903-c172-44ca-a0ff-ba2f727507ad",
+          "user_content": {
+            "parts": [
+              {
+                "text": "can you tell interest rate of ICICI"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "ICICI Bank offers a variety of interest rates depending on the type of account or loan product. Here's a general overview of their interest rates for different offerings:\n\n**Fixed Deposits (FDs)**\nICICI Bank Fixed Deposit interest rates typically vary based on the tenure and whether the depositor is a regular citizen or a senior citizen.\n\n*   **For Regular Citizens:** Interest rates on FDs generally range from 2.75% to 6.50% per annum for various tenures from 7 days to 10 years.\n*   **For Senior Citizens:** Senior citizens usually receive higher interest rates, ranging from 3.25% to 7.10% per annum for tenures from 7 days to 10 years.\n\nFor specific tenures, some rates mentioned include:\n*   As of July 14, 2025, the highest FD interest rate for regular customers is 6.60% per annum on deposits ranging from 2 years 1 day to 10 years or under the 5-year Tax Saver FD. For senior citizens, it's 7.10% per annum.\n*   Tax Saving FDs offer 6.50% p.a. to the general public and 7.10% p.a. to senior citizens for a 5-year tenure.\n\n**Savings Account**\nICICI Bank currently offers an interest rate of **2.5% per annum** across all savings account balances. The interest is calculated daily on the End Of Day (EOD) balance and credited quarterly.\n\n**Personal Loans**\nICICI Bank offers Personal Loans with competitive interest rates starting from **9.99% per annum**. Other sources indicate personal loan interest rates can range from 10.60% to 16.50% per annum. The interest rate for personal loans can depend on factors such as creditworthiness, employment type, income, loan amount, and tenure.\n\n**Home Loans**\nICICI Bank offers Home Loans with interest rates that start from **7.45% per annum**. These interest rates are often linked to the repo rate and can vary based on factors like bureau score, customer segment, and customer profile.\n\nIt's important to remember that interest rates are subject to change and can vary based on the specific product, tenure, and customer category. For the most accurate and up-to-date information, it's always best to check the official ICICI Bank website or contact them directly."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1772543928.21823
+        },
+        {
+          "invocation_id": "e-a8525ba6-e2c0-49c2-bda7-b27c125b4608",
+          "user_content": {
+            "parts": [
+              {
+                "text": "can you tell the working hours of icici"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "ICICI Bank branches generally operate with the following working hours, though it's always a good idea to confirm with your specific branch as timings can vary by location.\n\nHere's a general overview:\n\n**Monday to Friday:**\nMost ICICI Bank branches are open from **9:30 AM to 3:00 PM**. Some branches, especially in metro or semi-urban areas, might have extended hours until 4:00 PM or 4:30 PM, depending on local demand.\n\n**Saturdays:**\nICICI Bank follows the \"alternate Saturday\" policy:\n*   **1st, 3rd, and 5th Saturdays of the month:** Branches are open from **9:30 AM to 3:00 PM**.\n*   **2nd and 4th Saturdays of the month:** Branches remain **closed**.\n\n**Sundays and Public Holidays:**\nICICI Bank branches are generally **closed** on all Sundays and public holidays.\n\n**Lunch Timings:**\nWhile most branches observe a lunch break between **1:00 PM and 2:00 PM**, services are usually uninterrupted as staff members take staggered breaks to ensure at least one counter remains open for customer assistance. For faster service, it's often advisable to visit before 1:00 PM or after 2:15 PM.\n\n**Cash Counter Timings:**\nCash deposit and withdrawal services at the counters are typically available until **2:00 PM** on working days.\n\n**Digital Banking and ATMs:**\nFor your convenience, ICICI Bank offers several services 24/7, including:\n*   **Internet Banking and Mobile Banking:** Available round-the-clock for various transactions.\n*   **ATMs:** ICICI Bank ATMs are available 24 hours a day, 7 days a week for cash withdrawals, balance inquiries, and fund transfers.\n*   **Touch Banking Branches:** These are self-service branches that operate 24/7, 365 days a year, offering services like cash deposit/withdrawal, fund transfers, and more via automated kiosks.\n\nIt's always recommended to check the specific working hours of the branch you plan to visit using the ICICI Bank official website or by contacting their customer care for the most accurate information."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1772549488.046331
+        }
+      ],
+      "session_input": {
+        "app_name": "finance_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1772549572.003263
+    }
+  ],
+  "creation_timestamp": 1772549564.1934311
+}
