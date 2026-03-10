@@ -1,0 +1,10 @@
+python-dotenv
+langchain
+langchain_core
+langchain_community
+langchain-google-genai
+langchain-text-splitters
+beautifulsoup4
+sentence-transformers
+chromadb
+faiss-cpu
